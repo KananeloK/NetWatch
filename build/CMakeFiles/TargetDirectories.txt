@@ -1,0 +1,3 @@
+C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/build/CMakeFiles/NetWatch.dir
+C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/build/CMakeFiles/edit_cache.dir
+C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/build/CMakeFiles/rebuild_cache.dir
