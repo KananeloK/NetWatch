@@ -1,4 +1,8 @@
 # ninja log v7
 27	302	8185537952363288	help	29d8b3481edbdde9
-5	2151	8185540274027442	CMakeFiles/NetWatch.dir/src/main.cpp.obj	1c8d3b2822baf986
-2159	6613	8185540295575057	NetWatch.exe	f554b3359f6e68aa
+27	2844	8186009610171401	CMakeFiles/NetWatch.dir/src/main.cpp.obj	5e442c293e4d093f
+3277	5707	8186009642686636	NetWatch.exe	acf98ace1401a2e1
+180	3273	8186009611712332	CMakeFiles/NetWatch.dir/src/NetworkMonitor.cpp.obj	81c4313fe6b1ff9a
+28	3001	8186016555027147	CMakeFiles/NetWatch.dir/src/main.cpp.obj	5e442c293e4d093f
+227	3193	8186016557010838	CMakeFiles/NetWatch.dir/src/NetworkMonitor.cpp.obj	81c4313fe6b1ff9a
+25	2807	8186020441388141	NetWatch.exe	acf98ace1401a2e1

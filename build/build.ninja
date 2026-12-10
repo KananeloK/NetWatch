@@ -12,7 +12,7 @@
 
 # =============================================================================
 # Project: NetWatch
-# Configurations: 
+# Configurations: Debug
 # =============================================================================
 
 #############################################
@@ -20,6 +20,11 @@
 
 ninja_required_version = 1.5
 
+
+#############################################
+# Set configuration variable for custom commands.
+
+CONFIGURATION = Debug
 # =============================================================================
 # Include auxiliary files.
 
@@ -44,9 +49,20 @@ cmake_ninja_workdir = C$:/Users/lll/OneDrive/Documentos/Side$ PROJECTS/NETWATCH/
 
 build cmake_object_order_depends_target_NetWatch: phony || .
 
-build CMakeFiles/NetWatch.dir/src/main.cpp.obj: CXX_COMPILER__NetWatch_unscanned_ C$:/Users/lll/OneDrive/Documentos/Side$ PROJECTS/NETWATCH/src/main.cpp || cmake_object_order_depends_target_NetWatch
+build CMakeFiles/NetWatch.dir/src/main.cpp.obj: CXX_COMPILER__NetWatch_unscanned_Debug C$:/Users/lll/OneDrive/Documentos/Side$ PROJECTS/NETWATCH/src/main.cpp || cmake_object_order_depends_target_NetWatch
+  CONFIG = Debug
   DEP_FILE = CMakeFiles\NetWatch.dir\src\main.cpp.obj.d
-  FLAGS = -std=gnu++17
+  FLAGS = -g -std=gnu++17
+  INCLUDES = -I"C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/src"
+  OBJECT_DIR = CMakeFiles\NetWatch.dir
+  OBJECT_FILE_DIR = CMakeFiles\NetWatch.dir\src
+  TARGET_SUPPORT_DIR = CMakeFiles\NetWatch.dir
+
+build CMakeFiles/NetWatch.dir/src/NetworkMonitor.cpp.obj: CXX_COMPILER__NetWatch_unscanned_Debug C$:/Users/lll/OneDrive/Documentos/Side$ PROJECTS/NETWATCH/src/NetworkMonitor.cpp || cmake_object_order_depends_target_NetWatch
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles\NetWatch.dir\src\NetworkMonitor.cpp.obj.d
+  FLAGS = -g -std=gnu++17
+  INCLUDES = -I"C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/src"
   OBJECT_DIR = CMakeFiles\NetWatch.dir
   OBJECT_FILE_DIR = CMakeFiles\NetWatch.dir\src
   TARGET_SUPPORT_DIR = CMakeFiles\NetWatch.dir
@@ -59,7 +75,9 @@ build CMakeFiles/NetWatch.dir/src/main.cpp.obj: CXX_COMPILER__NetWatch_unscanned
 #############################################
 # Link the executable NetWatch.exe
 
-build NetWatch.exe: CXX_EXECUTABLE_LINKER__NetWatch_ CMakeFiles/NetWatch.dir/src/main.cpp.obj
+build NetWatch.exe: CXX_EXECUTABLE_LINKER__NetWatch_Debug CMakeFiles/NetWatch.dir/src/main.cpp.obj CMakeFiles/NetWatch.dir/src/NetworkMonitor.cpp.obj
+  CONFIG = Debug
+  FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\NetWatch.dir
   POST_BUILD = cd .

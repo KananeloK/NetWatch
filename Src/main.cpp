@@ -1,18 +1,53 @@
 
 #include <iostream>
 #include <string>
+#include "NetworkMonitor.h"
 
 using namespace std;
 
 int main()
 {
-    cout << "==================================" << endl;
-    cout << "          NETWATCH v1.0" << endl;
-    cout << "   Network Monitoring System" << endl;
-    cout << "==================================" << endl;
+    NetworkMonitor monitor;
 
-    cout << "\nWelcome to NetWatch!" << endl;
-    cout << "Application started successfully." << endl;
+    int choice;
+
+    do
+    {
+        monitor.displayMenu();
+
+        cin >> choice;
+
+        switch (choice)
+        {
+            case 1:
+                monitor.checkConnectivity();
+                break;
+
+            case 2:
+                monitor.monitorLatency();
+                break;
+
+            case 3:
+                monitor.dnsLookup();
+                break;
+
+            case 4:
+                cout << "\nTCP connectivity selected.\n";
+                break;
+
+            case 5:
+                cout << "\nMonitoring history selected.\n";
+                break;
+
+            case 0:
+                cout << "\nExiting NetWatch. Goodbye!\n";
+                break;
+
+            default:
+                cout << "\nInvalid choice. Try again.\n";
+        }
+
+    } while (choice != 0);
 
     return 0;
 }

@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -I\"C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/src\" -g -std=gnu++17 -o CMakeFiles\\NetWatch.dir\\src\\main.cpp.obj -c \"C:\\Users\\lll\\OneDrive\\Documentos\\Side PROJECTS\\NETWATCH\\src\\main.cpp\"",
+  "file": "C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/src/main.cpp",
+  "output": "C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/build/CMakeFiles/NetWatch.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -I\"C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/src\" -g -std=gnu++17 -o CMakeFiles\\NetWatch.dir\\src\\NetworkMonitor.cpp.obj -c \"C:\\Users\\lll\\OneDrive\\Documentos\\Side PROJECTS\\NETWATCH\\src\\NetworkMonitor.cpp\"",
+  "file": "C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/src/NetworkMonitor.cpp",
+  "output": "C:/Users/lll/OneDrive/Documentos/Side PROJECTS/NETWATCH/build/CMakeFiles/NetWatch.dir/src/NetworkMonitor.cpp.obj"
+}
+]
