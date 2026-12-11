@@ -11,3 +11,6 @@ add_executable(NetWatch
 )
 
 target_include_directories(NetWatch PRIVATE src)
+if(WIN32)
+    target_link_libraries(NetWatch PRIVATE ws2_32)
+endif()
