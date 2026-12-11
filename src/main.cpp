@@ -1,6 +1,5 @@
-
 #include <iostream>
-#include <string>
+#include <limits>
 #include "NetworkMonitor.h"
 
 using namespace std;
@@ -9,13 +8,25 @@ int main()
 {
     NetworkMonitor monitor;
 
-    int choice;
+    int choice = -1;
 
-    do
+    while (true)
     {
         monitor.displayMenu();
 
-        cin >> choice;
+        if (!(cin >> choice))
+        {
+            cout << "\nInvalid input! Please enter a number.\n";
+
+            cin.clear();
+
+            cin.ignore(
+                numeric_limits<streamsize>::max(),
+                '\n'
+            );
+
+            continue;
+        }
 
         switch (choice)
         {
@@ -32,22 +43,25 @@ int main()
                 break;
 
             case 4:
-                cout << "\nTCP connectivity selected.\n";
+                monitor.checkTCPConnection();
                 break;
 
             case 5:
-                cout << "\nMonitoring history selected.\n";
+                monitor.viewMonitoringHistory();
                 break;
 
-            case 0:
+           case 6:
+                monitor.clearMonitoringHistory();
+                break;         
+           
+           case 0:
                 cout << "\nExiting NetWatch. Goodbye!\n";
-                break;
+                return 0;
 
             default:
-                cout << "\nInvalid choice. Try again.\n";
+                cout << "\nInvalid choice. Select between 0 and 5.\n";
         }
-
-    } while (choice != 0);
+    }
 
     return 0;
 }
